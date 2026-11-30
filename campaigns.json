@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-11-23",
- "checkedAt": "2026-11-23",
+ "generatedAt": "2026-11-30",
+ "checkedAt": "2026-11-30",
  "campaigns": [
   {
    "id": "enpara-dijital-50",
    "bank": "Enpara",
    "title": "Netflix, Spotify ve YouTube Premium'a %50 iade",
    "benefit": "Ayda en çok 150 TL",
-   "detail": "Ayda 300 TL'ye kadar harcamanın %50'si iade edilir; toplam en çok 900 TL. Ayın Enparalısı olmak gerekir. App Store / Google Play üzerinden yapılan ödemeler sayılmaz.",
+   "detail": "Ayda 300 TL'ye kadar harcamanın %50'si iade edilir; toplam en çok 1.650 TL. Ayın Enparalısı olmak gerekir. App Store / Google Play üzerinden yapılan ödemeler sayılmaz.",
    "brands": [
     "Netflix",
     "Spotify",
