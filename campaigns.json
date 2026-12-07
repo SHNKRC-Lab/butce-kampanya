@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generatedAt": "2026-11-30",
- "checkedAt": "2026-11-30",
+ "generatedAt": "2026-12-07",
+ "checkedAt": "2026-12-07",
  "campaigns": [
   {
    "id": "enpara-dijital-50",
@@ -27,19 +27,18 @@
   {
    "id": "teb-visa-dijital-25",
    "bank": "TEB",
-   "title": "Visa kartlarla dijital platform aboneliklerine 300 TL'ye varan indirim",
-   "benefit": "Toplam en çok 300 TL indirim",
-   "detail": "Katılmak gerekir. TEB Visa bireysel kredi kartlarında; CEPTETEB, banka ve ticari kartlar hariç. Netflix, Spotify, Disney+, PlayStation ve Xbox dahil.",
+   "title": "Visa kartlarla dijital platform aboneliklerine %25, toplam 300 TL'ye varan indirim",
+   "benefit": "İşlem başına en çok 188 TL, toplam 300 TL",
+   "detail": "Katılmak gerekir. TEB Visa bireysel kredi kartlarında; CEPTETEB, banka ve ticari kartlar hariç. Netflix, Spotify, PlayStation ve Xbox dahil.",
    "brands": [
     "Netflix",
     "Spotify",
-    "Disney+",
     "PlayStation",
     "Xbox"
    ],
    "need": "kart",
-   "until": "2026-11-30",
-   "source": "https://kartavantaj.com/marka/xbox",
+   "until": "2026-12-31",
+   "source": "https://kartavantaj.com/kampanya/dijital-platform-indirim",
    "join": true,
    "refund": [
     "DIJITAL PLATFORM KAMPANYASI"
@@ -123,7 +122,7 @@
    ],
    "need": "kart",
    "until": "2026-12-31",
-   "source": "https://kartavantaj.com/marka/netflix",
+   "source": "https://kartavantaj.com/kampanya/netflix-spotify-ve-youtube-premium-keyfinizin-50-si-gspara-dan",
    "product": "GSPara / Fenerpara kartı",
    "match": [
     "QNB",
@@ -146,7 +145,7 @@
     "Gain"
    ],
    "need": "kart",
-   "until": "2026-11-30",
+   "until": "2026-12-31",
    "source": "https://www.bankkart.com.tr/kampanyalar/diger-kampanyalar/bankkart-genclilere-dijital-platform-odemelerinde-50-jest-lira",
    "product": "Bankkart Genç",
    "match": [
@@ -158,16 +157,16 @@
    "id": "hayatfinans-dijital",
    "bank": "Hayat Finans",
    "title": "Biz Kart ile dijital üyeliklere nakit iade",
-   "benefit": "%75'e varan iade, en çok 300 TL",
-   "detail": "Dijital üyelik ödemelerinde.",
+   "benefit": "%75'e varan nakit iade",
+   "detail": "Dijital üyelik ödemelerinde; üst sınır kampanya koşullarındadır.",
    "brands": [
     "Netflix",
     "Spotify",
     "YouTube Premium"
    ],
    "need": "kart",
-   "until": "2026-11-30",
-   "source": "https://kartavantaj.com/marka/netflix",
+   "until": "2026-12-31",
+   "source": "https://kartavantaj.com/kampanya/biz-kart-ile-dijital-uyeliklerde-75-nakit-iade-firsati",
    "match": [
     "HAYAT FINANS"
    ]
@@ -176,8 +175,8 @@
    "id": "burgan-on-dijital",
    "bank": "Burgan Bank",
    "title": "ON kredi kartıyla dijital platformlara %50 iade",
-   "benefit": "2.000 TL'ye kadar",
-   "detail": "Dijital platform ödemelerinde.",
+   "benefit": "Ayda en çok 250 TL",
+   "detail": "Tek seferde 500 TL ve üzeri dijital platform üyelik ödemelerinde %50 nakit iade.",
    "brands": [
     "Netflix",
     "Amazon Prime",
@@ -185,7 +184,7 @@
    ],
    "need": "kart",
    "until": "2026-12-31",
-   "source": "https://kartavantaj.com/marka/amazon-prime",
+   "source": "https://kartavantaj.com/kampanya/dijital-platform-uyeliklerinde-50-nakit-iade-firsati",
    "match": [
     "BURGAN"
    ]
@@ -239,28 +238,10 @@
     "Apple (iCloud+, Apple TV…)"
    ],
    "need": "kart",
-   "until": "2026-11-30",
+   "until": "2026-12-31",
    "source": "https://www.bonus.com.tr/kampanyalar/bonus-genc-steam-kampanyasi",
    "join": true,
    "product": "Bonus Genç",
-   "match": [
-    "GARANTI",
-    "BONUS"
-   ]
-  },
-  {
-   "id": "garanti-icloud",
-   "bank": "Garanti BBVA",
-   "title": "iCloud ödemeleri kadar bonus",
-   "benefit": "En çok 250 TL bonus",
-   "detail": "18–26 yaş; Garanti BBVA Mobil'de Garanti BBVA Genç alanından katılmak gerekir. Sanal kartlar ve dijital cüzdan harcamaları hariç.",
-   "brands": [
-    "Apple (iCloud+, Apple TV…)"
-   ],
-   "need": "kart",
-   "until": "2026-11-30",
-   "source": "https://www.bonus.com.tr/kampanyalar/bonus-icloud-odeme-kampanyalari",
-   "join": true,
    "match": [
     "GARANTI",
     "BONUS"
@@ -314,14 +295,16 @@
   {
    "id": "cuzdan-dijital",
    "bank": "Dijital cüzdanlar",
-   "title": "Tami, PeP, TKPay, N Kolay, Paycell ile dijital platformlara iade",
+   "title": "Tami, PeP, Paycell, TKPay, Papara ile dijital platform ve oyunlara iade",
    "benefit": "%20–50 iade",
-   "detail": "Ücretsiz uygulama ve sanal kartla; ör. Tami ile Netflix %50 (en çok 150 TL), Paycell ile Prime'ın yarısı.",
+   "detail": "Ücretsiz uygulama ve sanal kartla; ör. Tami ile Netflix %50 (en çok 150 TL), Paycell ile Netflix'in yarısı, PeP ile Steam ve PlayStation %20.",
    "brands": [
     "Netflix",
     "Spotify",
-    "Amazon Prime",
-    "PlayStation"
+    "YouTube Premium",
+    "PlayStation",
+    "Xbox",
+    "ChatGPT"
    ],
    "need": "yok",
    "until": "2026-12-31",
@@ -329,13 +312,14 @@
   },
   {
    "id": "operator-ucretsiz",
-   "bank": "Vodafone / Trendyol Plus",
-   "title": "Spotify ve Amazon Prime birkaç ay ücretsiz",
+   "bank": "Vodafone / Türk Telekom / Trendyol Plus",
+   "title": "Spotify, YouTube Premium ve Exxen birkaç ay ücretsiz",
    "benefit": "3–4 ay ücretsiz",
-   "detail": "Operatör ya da Trendyol Plus üyeliğiyle.",
+   "detail": "Operatör ya da Trendyol Plus üyeliğiyle; ör. Trendyol Plus ile 4 ay Spotify, 3 ay YouTube Premium ve 3 ay Exxen.",
    "brands": [
     "Spotify",
-    "Amazon Prime"
+    "YouTube Premium",
+    "Exxen"
    ],
    "need": "yok",
    "until": "2026-12-31",
@@ -345,8 +329,8 @@
    "id": "maximum-genc-dijital-50",
    "bank": "İş Bankası",
    "title": "Maximum Genç ile dijital ve oyun platformlarına %50 MaxiPuan",
-   "benefit": "Ödemelerde %50 MaxiPuan",
-   "detail": "İşCep veya Maximum Mobil'den katılmak gerekir. Seçili dijital ve oyun platformlarında geçerli; güncel platform listesi kampanya koşullarındadır.",
+   "benefit": "Ayda en çok 100 TL MaxiPuan",
+   "detail": "50 TL ve üzeri ödemelerde %50 MaxiPuan. İşCep veya Maximum Mobil'den katılmak gerekir; Maximum Genç kredi ve bankamatik kartları geçerli. Platform adı işlem açıklamasında yer almalı.",
    "brands": [
     "Netflix",
     "Spotify",
@@ -360,8 +344,8 @@
     "Xbox"
    ],
    "need": "kart",
-   "until": "2026-12-01",
-   "source": "https://kartavantaj.com/marka/xbox",
+   "until": "2026-12-31",
+   "source": "https://kartavantaj.com/kampanya/dijital-ve-gaming-platformlari-odemelerinde-50-maxipuan",
    "join": true,
    "product": "Maximum Genç",
    "match": [
@@ -432,7 +416,7 @@
     "Apple (iCloud+, Apple TV…)"
    ],
    "need": "kart",
-   "until": "2026-11-30",
+   "until": "2026-12-31",
    "source": "https://kartavantaj.com/kampanya/dijital-platformlarda-200-tl-worldpuan",
    "join": true,
    "match": [
@@ -472,7 +456,7 @@
     "Adobe"
    ],
    "need": "kart",
-   "until": "2026-11-30",
+   "until": "2027-01-03",
    "source": "https://www.isbank.com.tr/kampanyalar/yapay-zeka-odemenize-maxipuan",
    "join": true,
    "match": [
@@ -514,76 +498,12 @@
     "Claude"
    ],
    "need": "kart",
-   "until": "2026-11-30",
+   "until": "2026-12-31",
    "source": "https://kartavantaj.com/kampanya/secili-yapay-zeka-platformlarinda-300-tl-ye-varan-parapuan",
    "join": true,
    "match": [
     "QNB",
     "FINANSBANK"
-   ]
-  },
-  {
-   "id": "yapikredi-yeni-dizi-film",
-   "bank": "Yapı Kredi",
-   "title": "Yeni müşterilere 3 ay dizi-film aboneliği kadar nakit iade",
-   "benefit": "Aylık platform başına en çok 200 TL, toplam 2.400 TL",
-   "detail": "İlk kez Yapı Kredili olanlara; Yapı Kredi Mobil'de müşteri olurken kampanya koduyla başvurmak gerekir. 50 TL ve üzeri abonelik ödemelerinde, 3 ay boyunca. Bireysel kredi kartı; uygulama mağazası ödemeleri hariç.",
-   "brands": [
-    "Netflix",
-    "Amazon Prime",
-    "BluTV / HBO Max",
-    "Disney+"
-   ],
-   "need": "kart",
-   "until": "2026-11-30",
-   "source": "https://www.yapikredi.com.tr/kampanyalar/detay/257116",
-   "join": true,
-   "match": [
-    "YAPI KREDI",
-    "YAPIKREDI",
-    "WORLD"
-   ]
-  },
-  {
-   "id": "yapikredi-play-yeni-dijital",
-   "bank": "Yapı Kredi",
-   "title": "Yeni Play'lilere dijital platformlarda %50 puan",
-   "benefit": "Ayda en çok 150 TL",
-   "detail": "18–26 yaş, ilk kez Yapı Kredi Mobil'den müşteri olanlara; kampanya koduyla başvurmak ve World Mobil'den katılmak gerekir. Netflix, Prime, Spotify, YouTube, beIN Connect, Exxen ve BluTV dahil.",
-   "brands": [
-    "Netflix",
-    "Amazon Prime",
-    "Spotify",
-    "YouTube Premium",
-    "TOD / beIN",
-    "Exxen",
-    "BluTV / HBO Max"
-   ],
-   "need": "kart",
-   "until": "2026-11-30",
-   "source": "https://www.yapikredi.com.tr/kampanyalar/detay/254998",
-   "join": true,
-   "product": "Play",
-   "match": [
-    "YAPI KREDI",
-    "YAPIKREDI",
-    "WORLD"
-   ]
-  },
-  {
-   "id": "burgan-on-oyun-300",
-   "bank": "Burgan Bank",
-   "title": "ON kredi kartıyla oyun platformlarında 300 TL iade",
-   "benefit": "300 TL iade",
-   "detail": "Oyun platformu ödemelerinde.",
-   "brands": [
-    "Xbox"
-   ],
-   "need": "kart",
-   "until": "2026-11-30",
-   "source": "https://kartavantaj.com/marka/xbox",
-   "match": [
-    "BURGAN"
    ]
   },
   {
@@ -618,29 +538,12 @@
     "Claude"
    ],
    "need": "kart",
-   "until": "2026-11-30",
-   "source": "https://kartavantaj.com/marka/claude",
+   "until": "2026-12-31",
+   "source": "https://kartavantaj.com/kampanya/secili-yapay-zeka-platformlari-nda-300-e-varan-mil",
    "product": "QNB Miles&Smiles",
    "match": [
     "QNB",
     "FINANSBANK"
-   ]
-  },
-  {
-   "id": "ziraat-dinamik-tod",
-   "bank": "Ziraat Bankası",
-   "title": "Bankkart Dinamik ile TOD Taraftar paketi 1 ay ücretsiz",
-   "benefit": "1 ay ücretsiz TOD Taraftar",
-   "detail": "TOD Taraftar paketi aboneliğinde.",
-   "brands": [
-    "TOD / beIN"
-   ],
-   "need": "kart",
-   "until": "2026-11-30",
-   "source": "https://kartavantaj.com/marka/bein-connect",
-   "product": "Bankkart Dinamik",
-   "match": [
-    "ZIRAAT"
    ]
   },
   {
@@ -658,6 +561,63 @@
    "match": [
     "HALKBANK",
     "PARAF"
+   ]
+  },
+  {
+   "id": "yapikredi-play-dijital-50",
+   "bank": "Yapı Kredi",
+   "title": "Play ile seçili dizi, film ve müzik platformlarına %50 indirim",
+   "benefit": "İşlem başına en çok 150 TL",
+   "detail": "Yapı Kredi Play kartla seçili dijital platform ödemelerinde; güncel platform listesi kampanya koşullarındadır.",
+   "brands": [
+    "Netflix",
+    "YouTube Premium"
+   ],
+   "need": "kart",
+   "until": "2026-12-31",
+   "source": "https://kartavantaj.com/kampanya/yapi-kredi-play-ile-secili-dizi-film-ve-cevrimici-muzik-platform-harcamalarina-50-indirim-firsati",
+   "product": "Play",
+   "match": [
+    "YAPI KREDI",
+    "YAPIKREDI",
+    "WORLD"
+   ]
+  },
+  {
+   "id": "burgan-on-chatgpt-250",
+   "bank": "Burgan Bank",
+   "title": "ON kredi kartıyla ChatGPT ödemesine 250 TL iade",
+   "benefit": "250 TL nakit iade",
+   "detail": "ChatGPT abonelik ödemelerinde.",
+   "brands": [
+    "ChatGPT"
+   ],
+   "need": "kart",
+   "until": "2026-12-31",
+   "source": "https://kartavantaj.com/kampanya/on-kredi-karti-chatgpt-kampanyasi",
+   "match": [
+    "BURGAN"
+   ]
+  },
+  {
+   "id": "tombank-hadi-dijital-50",
+   "bank": "TOM Bank",
+   "title": "Hadi Kart ile dijital platform ve yapay zeka ödemelerine %50'ye varan iade",
+   "benefit": "Ayda en çok 500 TL, işlem başına 50 TL",
+   "detail": "Seçili dijital platform ve yapay zeka ödemelerinde.",
+   "brands": [
+    "Netflix",
+    "Spotify",
+    "YouTube Premium"
+   ],
+   "need": "kart",
+   "until": "2026-12-31",
+   "source": "https://kartavantaj.com/kampanya/dijital-platform-ve-yapay-zeka-odemelerinde-50ye-varan-iade",
+   "product": "Hadi Kart",
+   "match": [
+    "TOM BANK",
+    "TOMBANK",
+    "HADI"
    ]
   }
  ]
